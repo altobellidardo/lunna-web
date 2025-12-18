@@ -8,11 +8,11 @@ import {
   CardTitle,
 } from '@/components/ui/card'
 import Link from 'next/link'
-import { RecoverForm } from '../../../components/auth/recoverForm'
+import { RecoverForm } from '@/components/auth/recoverForm'
 
 async function RecoverPage () {
   return (
-    <main className='min-h-screen flex items-center justify-center'>
+    <main className='flex items-center justify-center'>
       <Card className='w-full max-w-sm'>
         <CardHeader>
           <CardTitle>Recuperar contraseña</CardTitle>

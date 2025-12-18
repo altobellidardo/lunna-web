@@ -4,6 +4,7 @@ import './globals.css'
 import { Toaster } from '@/components/ui/sonner'
 import { CircleAlert, CircleCheck, CircleChevronRight, TriangleAlert } from 'lucide-react'
 import { ZustandProvider } from '@/providers/zustand-provider'
+import { Header } from '@/components/header'
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -40,7 +41,10 @@ export default function RootLayout ({
           }}
         />
         <ZustandProvider>
-          {children}
+          <div className='min-h-screen'>
+            <Header />
+            {children}
+          </div>
         </ZustandProvider>
       </body>
     </html>

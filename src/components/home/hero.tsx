@@ -1,21 +1,17 @@
 import { Button } from '@/components/ui/button'
 import { Ticket, Users } from 'lucide-react'
-import { Header } from '@/components/header'
 
 export function Hero () {
   return (
-    <section className='relative min-h-screen flex items-center justify-center overflow-hidden'>
+    <section className='relative flex items-center justify-center overflow-hidden'>
       {/* Background decorative elements */}
       <div className='absolute inset-0 bg-linear-to-b from-background via-background/95 to-background' />
       <div className='absolute top-20 right-20 w-96 h-96 bg-primary/20 rounded-full blur-3xl animate-pulse' />
       <div className='absolute bottom-20 left-20 w-80 h-80 bg-secondary/20 rounded-full blur-3xl animate-pulse delay-1000' />
 
-      {/* Navigation */}
-      <Header />
-
       {/* Hero content */}
       <div className='relative z-10 max-w-7xl mx-auto px-6 text-center'>
-        <div className='mt-24 inline-flex items-center gap-2 px-4 py-2 bg-card/50 backdrop-blur-sm border border-border rounded-full mb-8'>
+        <div className='inline-flex items-center gap-2 px-4 py-2 bg-card/50 backdrop-blur-sm border border-border rounded-full mb-8'>
           <span className='relative flex h-2 w-2'>
             <span className='animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75' />
             <span className='relative inline-flex rounded-full h-2 w-2 bg-primary' />

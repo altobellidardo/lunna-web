@@ -13,9 +13,9 @@ import Link from 'next/link'
 
 async function CreateEventPage () {
   return (
-    <div className='min-h-screen'>
+    <div>
       <Header />
-      <main className='min-h-screen flex items-center justify-center'>
+      <main className='flex items-center justify-center'>
         <Card className='w-full max-w-sm'>
           <CardHeader>
             <CardTitle>Crea tu evento</CardTitle>

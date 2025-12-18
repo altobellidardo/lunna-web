@@ -8,12 +8,12 @@ import {
   CardTitle,
 } from '@/components/ui/card'
 import Link from 'next/link'
-import { SignInForm } from '../../../components/auth/signInForm'
+import { SignInForm } from '@/components/auth/signInForm'
 import { GoogleButton } from '@/components/auth/google'
 
 async function SignUpPage () {
   return (
-    <main className='min-h-screen flex items-center justify-center'>
+    <main className='flex items-center justify-center'>
       <Card className='w-full max-w-sm'>
         <CardHeader>
           <CardTitle>Ingresa a tu cuenta</CardTitle>
