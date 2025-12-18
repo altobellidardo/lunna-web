@@ -1,6 +1,9 @@
 import type { Metadata } from 'next'
 import { Geist, Geist_Mono as GeistMono } from 'next/font/google'
 import './globals.css'
+import { Toaster } from '@/components/ui/sonner'
+import { CircleAlert, CircleCheck, CircleChevronRight, TriangleAlert } from 'lucide-react'
+import { ZustandProvider } from '@/providers/zustand-provider'
 
 const geistSans = Geist({
   variable: '--font-geist-sans',
@@ -26,7 +29,19 @@ export default function RootLayout ({
   return (
     <html lang='es'>
       <body className={`${geistSans.variable} ${geistMono.variable} antialiased dark`}>
-        {children}
+        <Toaster
+          swipeDirections={['left', 'right']}
+          richColors
+          icons={{
+            error: <TriangleAlert />,
+            success: <CircleCheck />,
+            warning: <CircleAlert />,
+            info: <CircleChevronRight />
+          }}
+        />
+        <ZustandProvider>
+          {children}
+        </ZustandProvider>
       </body>
     </html>
   )
